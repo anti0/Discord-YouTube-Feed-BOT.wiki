@@ -1,0 +1,2 @@
+### Introduction
+YouTube Feed is a bot built for Discord using the discord.py library. It's main features are live YouTube videos and livestreams announcements, with more features to come. At the moment it is built entirely by AntiNulled_.
